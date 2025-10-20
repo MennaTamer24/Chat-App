@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "747092264001",
+    "project_id": "website-9e46d",
+    "storage_bucket": "website-9e46d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:747092264001:android:e748d3bc2652a1ed15f2c0",
+        "android_client_info": {
+          "package_name": "com.example.scholer_chat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0asDxAwZCxXkrcLjTyRW7OGP4u6zsd4g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
